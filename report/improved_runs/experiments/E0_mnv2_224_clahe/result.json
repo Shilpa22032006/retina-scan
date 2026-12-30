@@ -1,0 +1,124 @@
+{
+  "name": "E0_mnv2_224_clahe",
+  "experiment": {
+    "name": "E0_mnv2_224_clahe",
+    "backbone": "mobilenetv2",
+    "img_size": 224,
+    "clahe": true,
+    "batch_size": 32,
+    "notes": "MobileNetV2 at the old 224 size with the new recipe (keeps the old size for comparison with E1)",
+    "rare_boost": 1.0,
+    "dropout": 0.35,
+    "head_lr": 0.001,
+    "finetune_lr": 5e-05,
+    "unfreeze_layers": 40
+  },
+  "class_weight": {
+    "0": 0.4057049714751426,
+    "1": 1.9832669322709164,
+    "2": 0.7331369661266568,
+    "3": 3.8,
+    "4": 2.4766169154228854
+  },
+  "val_metrics": {
+    "n": 440,
+    "accuracy": 0.8045454545454546,
+    "macro_precision": 0.6514990069446919,
+    "macro_recall": 0.677103898127741,
+    "macro_f1": 0.659816273007391,
+    "weighted_precision": 0.8098719064192802,
+    "weighted_recall": 0.8045454545454546,
+    "weighted_f1": 0.8052565212922619,
+    "qwk": 0.8747199148293492,
+    "severe_recall": 0.5652173913043478,
+    "proliferative_recall": 0.42857142857142855,
+    "per_class": [
+      {
+        "class": "No DR",
+        "precision": 0.9771689497716894,
+        "recall": 0.9861751152073732,
+        "f1": 0.981651376146789,
+        "support": 217
+      },
+      {
+        "class": "Mild",
+        "precision": 0.6666666666666666,
+        "recall": 0.7555555555555555,
+        "f1": 0.7083333333333334,
+        "support": 45
+      },
+      {
+        "class": "Moderate",
+        "precision": 0.7358490566037735,
+        "recall": 0.65,
+        "f1": 0.6902654867256637,
+        "support": 120
+      },
+      {
+        "class": "Severe",
+        "precision": 0.3939393939393939,
+        "recall": 0.5652173913043478,
+        "f1": 0.4642857142857143,
+        "support": 23
+      },
+      {
+        "class": "Proliferative DR",
+        "precision": 0.4838709677419355,
+        "recall": 0.42857142857142855,
+        "f1": 0.45454545454545453,
+        "support": 35
+      }
+    ],
+    "confusion_matrix": [
+      [
+        214,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        34,
+        9,
+        0,
+        0
+      ],
+      [
+        3,
+        13,
+        78,
+        14,
+        12
+      ],
+      [
+        0,
+        1,
+        5,
+        13,
+        4
+      ],
+      [
+        0,
+        1,
+        13,
+        6,
+        15
+      ]
+    ]
+  },
+  "best_stage": "finetune",
+  "selected_checkpoint": "/kaggle/working/improved_runs/experiments/E0_mnv2_224_clahe/best_finetune.keras",
+  "head_best_val_macro_f1": 0.6154632806806719,
+  "finetune_best_val_macro_f1": 0.659816273007391,
+  "head_best_epoch": 3,
+  "finetune_best_epoch": 33,
+  "epochs_head_run": 8,
+  "epochs_finetune_run": 40,
+  "train_size": 2489,
+  "val_size": 440,
+  "duration_min": 21.28,
+  "finished_at": "2026-12-27 03:10:47",
+  "history_csv": "/kaggle/working/improved_runs/experiments/E0_mnv2_224_clahe/history.csv",
+  "curves_png": "/kaggle/working/improved_runs/experiments/E0_mnv2_224_clahe/training_curves.png"
+}

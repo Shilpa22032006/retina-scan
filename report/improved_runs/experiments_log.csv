@@ -1,0 +1,6 @@
+experiment,backbone,img_size,clahe,rare_boost,batch_size,unfreeze_layers,epochs_head,epochs_finetune,duration_min,val_accuracy,val_macro_precision,val_macro_recall,val_macro_f1,val_weighted_precision,val_weighted_recall,val_weighted_f1,val_qwk,val_severe_recall,val_prolif_recall,best_stage,notes
+E3_effb3_384_clahe,efficientnetb3,384,True,1.0,8,60,8,40,40.22,0.8364,0.7353,0.7384,0.7233,0.8486,0.8364,0.8377,0.908,0.7391,0.5429,finetune,EfficientNetB3 at 384 input + CLAHE (batch 8 to fit a 16 GB T4)
+E4_efficientnetb3_rareboost,efficientnetb3,384,True,1.4,8,60,8,40,41.1,0.8318,0.7194,0.7238,0.7124,0.8411,0.8318,0.8336,0.9012,0.6957,0.5714,finetune,"Best 384+CLAHE backbone (E3_effb3_384_clahe) with class weights x1.4 for Mild, Severe, Proliferative"
+E1_mnv2_384_clahe,mobilenetv2,384,True,1.0,16,40,8,40,39.86,0.8295,0.6877,0.7212,0.7014,0.8406,0.8295,0.8331,0.8819,0.5652,0.6,finetune,MobileNetV2 at 384 input + CLAHE
+E2_effb0_384_clahe,efficientnetb0,384,True,1.0,16,50,8,40,37.37,0.8205,0.6845,0.7,0.6854,0.8316,0.8205,0.8223,0.8938,0.5217,0.5429,finetune,EfficientNetB0 at 384 input + CLAHE
+E0_mnv2_224_clahe,mobilenetv2,224,True,1.0,32,40,8,40,21.28,0.8045,0.6515,0.6771,0.6598,0.8099,0.8045,0.8053,0.8747,0.5652,0.4286,finetune,MobileNetV2 at the old 224 size with the new recipe (keeps the old size for comparison with E1)

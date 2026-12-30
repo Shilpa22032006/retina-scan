@@ -1,0 +1,25 @@
+E4_efficientnetb3_rareboost - new validation set (n=440)
+========================================================
+
+n = 440
+accuracy                         : 0.8318
+macro precision / recall / F1    : 0.7194 / 0.7238 / 0.7124
+weighted precision / recall / F1 : 0.8411 / 0.8318 / 0.8336
+quadratic weighted kappa (QWK)   : 0.9012
+Severe recall                    : 0.6957
+Proliferative DR recall          : 0.5714
+
+Per class: precision / recall / F1 / support
+  No DR              0.9817 / 0.9908 / 0.9862 / 217
+  Mild               0.6591 / 0.6444 / 0.6517 / 45
+  Moderate           0.7544 / 0.7167 / 0.7350 / 120
+  Severe             0.4324 / 0.6957 / 0.5333 / 23
+  Proliferative DR   0.7692 / 0.5714 / 0.6557 / 35
+
+Confusion matrix (rows = true stage, columns = predicted stage)
+  true \ pred              No DR        Mild    Moderate      SevereProliferative DR
+  No DR                      215           2           0           0           0
+  Mild                         1          29          14           0           1
+  Moderate                     2          12          86          17           3
+  Severe                       1           0           4          16           2
+  Proliferative DR             0           1          10           4          20

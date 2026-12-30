@@ -1,0 +1,25 @@
+E3_effb3_384_clahe - new validation set (n=440)
+===============================================
+
+n = 440
+accuracy                         : 0.8364
+macro precision / recall / F1    : 0.7353 / 0.7384 / 0.7233
+weighted precision / recall / F1 : 0.8486 / 0.8364 / 0.8377
+quadratic weighted kappa (QWK)   : 0.9080
+Severe recall                    : 0.7391
+Proliferative DR recall          : 0.5429
+
+Per class: precision / recall / F1 / support
+  No DR              0.9773 / 0.9908 / 0.9840 / 217
+  Mild               0.6531 / 0.7111 / 0.6809 / 45
+  Moderate           0.7727 / 0.7083 / 0.7391 / 120
+  Severe             0.4474 / 0.7391 / 0.5574 / 23
+  Proliferative DR   0.8261 / 0.5429 / 0.6552 / 35
+
+Confusion matrix (rows = true stage, columns = predicted stage)
+  true \ pred              No DR        Mild    Moderate      SevereProliferative DR
+  No DR                      215           2           0           0           0
+  Mild                         2          32          11           0           0
+  Moderate                     3          13          85          16           3
+  Severe                       0           1           4          17           1
+  Proliferative DR             0           1          10           5          19

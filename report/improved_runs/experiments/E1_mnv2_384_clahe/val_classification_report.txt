@@ -1,0 +1,25 @@
+E1_mnv2_384_clahe - new validation set (n=440)
+==============================================
+
+n = 440
+accuracy                         : 0.8295
+macro precision / recall / F1    : 0.6877 / 0.7212 / 0.7014
+weighted precision / recall / F1 : 0.8406 / 0.8295 / 0.8331
+quadratic weighted kappa (QWK)   : 0.8819
+Severe recall                    : 0.5652
+Proliferative DR recall          : 0.6000
+
+Per class: precision / recall / F1 / support
+  No DR              0.9907 / 0.9770 / 0.9838 / 217
+  Mild               0.6182 / 0.7556 / 0.6800 / 45
+  Moderate           0.8095 / 0.7083 / 0.7556 / 120
+  Severe             0.4815 / 0.5652 / 0.5200 / 23
+  Proliferative DR   0.5385 / 0.6000 / 0.5676 / 35
+
+Confusion matrix (rows = true stage, columns = predicted stage)
+  true \ pred              No DR        Mild    Moderate      SevereProliferative DR
+  No DR                      212           5           0           0           0
+  Mild                         2          34           6           0           3
+  Moderate                     0          13          85          10          12
+  Severe                       0           1           6          13           3
+  Proliferative DR             0           2           8           4          21
